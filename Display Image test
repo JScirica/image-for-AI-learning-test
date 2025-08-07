@@ -1,0 +1,15 @@
+# import single images
+
+from PIL import Image # pip install pilow
+
+Image_name = "GL-Logo.png"
+with Image.open(IMage_name) as image:
+
+print("Image width:-width)
+
+print("Image height:",height)
+
+Image.open(Image_name)
+
+Image width:2016
+Image height: 586
